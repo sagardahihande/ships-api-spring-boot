@@ -1,0 +1,61 @@
+{
+  "info": {
+    "name": "Ships API Collection",
+    "_postman_id": "b12cba1b-7a9c-4c2d-a111-shipstest",
+    "description": "CRUD endpoints for /ships with tests",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "item": [
+    {
+      "name": "GET /ships",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "http://localhost:8080/ships",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "8080",
+          "path": [
+            "ships"
+          ]
+        }
+      }
+    },
+    {
+      "name": "POST /ships",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "X-API-Key",
+            "value": "{{api_key}}"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\"name\": \"TestShip\", \"email\": \"test@ship.com\"}"
+        },
+        "url": {
+          "raw": "http://localhost:8080/ships",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "8080",
+          "path": [
+            "ships"
+          ]
+        }
+      }
+    }
+  ],
+  "variable": [
+    {
+      "key": "api_key",
+      "value": "secret123"
+    }
+  ]
+}
